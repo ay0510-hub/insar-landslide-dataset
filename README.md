@@ -10,10 +10,12 @@ This repository provides the split lists, experiment settings, scripts and evalu
 |---|---:|---:|---:|---:|---|
 | Random by tile | 2,990 | 996 | 998 | 10 | [Awork](evaluation/Awork/) |
 | Random by tile, with training crops | 2,990 | 996 | 998 | 3 | [Bwork](evaluation/Bwork/) |
+| Random by tile, doubled schedule (200 epochs) | 2,990 | 996 | 998 | 3 | [Hwork](evaluation/Hwork/) |
+| Random by tile, with training crops, doubled schedule (100 epochs) | 2,990 | 996 | 998 | 3 | [Iwork](evaluation/Iwork/) |
 | Grouped by source image | 2,992 | 1,000 | 992 | 42 | [G1work](evaluation/G1work/) |
 | Prefix held out | 2,988 | 988 | 1,008 | 10 | [G2work](evaluation/G2work/) |
 
-Counts refer to the original tiles before adding training crops. Bwork reuses three Awork baseline evaluations for paired comparisons. The four rows represent **65 distinct training runs**.
+Counts refer to the original tiles before adding training crops. Bwork, Hwork and Iwork reuse three Awork baseline evaluations for paired comparisons, and Iwork also repeats the three Bwork evaluations. The six rows represent **71 distinct training runs**. Hwork and Iwork double the number of training iterations of Awork and Bwork. They are published as run lists and evaluation tables, and `prepare_workspace.py` does not configure them. Their run lists were regenerated from the script that defined these runs (`scripts/history/add_budget_control.py`), and the weights and predictions of these six runs are no longer available.
 
 For the prefix-held-out split, the test set contains all tiles with prefix `S157_1`. Compare the [ten runs](evaluation/G2work/metrics_per_run.csv) or the [five paired seeds](evaluation/G2work/paired_summary.csv). The [K07–K10 tables](evaluation/G2work/K07-K10/) isolate the added runs for seeds 3 and 4. These four runs are already included in the ten-run tables.
 

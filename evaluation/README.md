@@ -25,6 +25,10 @@ The fixed thresholds are 0.25 and 0.45. The validation-selected settings target 
 
 The [added runs](G2work/K07-K10/metrics_per_run.csv) have 24 [operating-point rows](G2work/K07-K10/operating_points.csv) and 46 [paired metric differences](G2work/K07-K10/paired_diff.csv). Use the full [group summary](G2work/summary_by_group.csv) and [paired summary](G2work/paired_summary.csv) for five-seed estimates.
 
+## Training-budget controls
+
+[Hwork](Hwork/) trains the whole-tile baseline of the random split for 200 epochs, and [Iwork](Iwork/) trains tiles plus training crops for 100 epochs, both with seeds 0–2. Each doubles the training iterations of its counterpart in Awork or Bwork. The Hwork tables repeat the Awork baselines of the same seeds (A01–A03), and the Iwork tables repeat A01–A03 and B01–B03, so that the paired differences from the Awork baseline can be read from one folder.
+
 ## Rendering sensitivity
 
 The [G1](G1work/evaluation_excl_aligned/) and [G2](G2work/evaluation_excl_aligned/) results use the same Ultralytics AP calculation as the primary evaluations. The `all` rows reproduce the primary AP results. The `excl` rows exclude flagged tiles from validation and testing without retraining.

@@ -1,0 +1,4 @@
+run_id,tier,priority,name,weights,variant,data_yaml,split,epochs,close_mosaic,seed,tau,lam,use_iso,use_color,use_protect,extra_args,project,output_dir,est_minutes,status,notes
+H01,A,8,H01_y26n_base_rand_e200_s0,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,200,20,0,,,,,,warmup_epochs=6.0,@WORK@/runs,@WORK@/runs/H01_y26n_base_rand_e200_s0,58.9,pending,训练量对照：整图 200 轮 = 18800 次迭代，对齐切片 100 轮的 18700 次
+H02,A,8,H02_y26n_base_rand_e200_s1,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,200,20,1,,,,,,warmup_epochs=6.0,@WORK@/runs,@WORK@/runs/H02_y26n_base_rand_e200_s1,58.9,pending,训练量对照：整图 200 轮 = 18800 次迭代，对齐切片 100 轮的 18700 次
+H03,A,8,H03_y26n_base_rand_e200_s2,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,200,20,2,,,,,,warmup_epochs=6.0,@WORK@/runs,@WORK@/runs/H03_y26n_base_rand_e200_s2,58.9,pending,训练量对照：整图 200 轮 = 18800 次迭代，对齐切片 100 轮的 18700 次

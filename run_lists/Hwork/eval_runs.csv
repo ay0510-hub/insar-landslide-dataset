@@ -1,0 +1,4 @@
+name,group,seed,baseline_group,test_json,val_json
+H01_y26n_base_rand_e200_s0,y26n_base_rand_e200,0,y26n_base_rand,@WORK@/runs/H01_y26n_base_rand_e200_s0/eval_test/predictions.jsonl,@WORK@/runs/H01_y26n_base_rand_e200_s0/eval_val/predictions.jsonl
+H02_y26n_base_rand_e200_s1,y26n_base_rand_e200,1,y26n_base_rand,@WORK@/runs/H02_y26n_base_rand_e200_s1/eval_test/predictions.jsonl,@WORK@/runs/H02_y26n_base_rand_e200_s1/eval_val/predictions.jsonl
+H03_y26n_base_rand_e200_s2,y26n_base_rand_e200,2,y26n_base_rand,@WORK@/runs/H03_y26n_base_rand_e200_s2/eval_test/predictions.jsonl,@WORK@/runs/H03_y26n_base_rand_e200_s2/eval_val/predictions.jsonl

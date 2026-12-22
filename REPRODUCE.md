@@ -54,3 +54,5 @@ python work/excl_audit/eval_exclude_aligned.py G1work G2work
 ```
 
 Each `run_matrix.py` writes new results under its own work folder. The checked-in [tables](evaluation/README.md) remain separate for comparison. `scripts/history/` and the older Awork and Bwork `prepare.py` scripts document how the experiment was extended. They expect historical inputs and are unnecessary when using the published final run lists.
+
+Hwork and Iwork are not created by `prepare_workspace.py`. Their [run lists](run_lists/) give the settings that differ from Awork and Bwork: 200 epochs for whole tiles in Hwork and 100 epochs for tiles plus crops in Iwork, with the mosaic and warm-up settings listed there. The script that defined these runs appends them to the Awork and Bwork lists, so `@WORK@` in the Hwork and Iwork lists stands for those two folders.

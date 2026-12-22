@@ -1,0 +1,4 @@
+run_id,tier,priority,name,weights,variant,data_yaml,split,epochs,close_mosaic,seed,tau,lam,use_iso,use_color,use_protect,extra_args,project,output_dir,est_minutes,status,notes
+I01,B,8,I01_y26n_base_slice_e100_s0,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,0,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/I01_y26n_base_slice_e100_s0,55.1,pending,训练量对照：整图+切片 100 轮 = 18700 次迭代，三个种子重跑原稿设置
+I02,B,8,I02_y26n_base_slice_e100_s1,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,1,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/I02_y26n_base_slice_e100_s1,55.1,pending,训练量对照：整图+切片 100 轮 = 18700 次迭代，三个种子重跑原稿设置
+I03,B,8,I03_y26n_base_slice_e100_s2,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,2,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/I03_y26n_base_slice_e100_s2,55.1,pending,训练量对照：整图+切片 100 轮 = 18700 次迭代，三个种子重跑原稿设置

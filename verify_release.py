@@ -45,7 +45,7 @@ def main():
         check(all(by_id[r["tile"]][k] == r[k] for k in ("orig_name", "g1", "g2")), r["tile"])
     print("4,984 tiles, 462 source images, 3 splits and 86 flagged tiles verified.")
     all_runs = set()
-    for group, count in {"Awork": 10, "Bwork": 3, "G1work": 42, "G2work": 10}.items():
+    for group, count in {"Awork": 10, "Bwork": 3, "Hwork": 3, "Iwork": 3, "G1work": 42, "G2work": 10}.items():
         manifest = read(f"run_lists/{group}/run_manifest.csv")
         runs = read(f"run_lists/{group}/eval_runs.csv")
         train = {r["name"]: r["seed"] for r in manifest}
@@ -57,8 +57,10 @@ def main():
         metrics = read(folder + "/metrics_per_run.csv")
         lookup = {r["run"]: r for r in metrics}
         expected = set(train)
-        if group == "Bwork":
+        if group in ("Bwork", "Hwork", "Iwork"):
             expected.update(r for r in all_runs if r[:3] in {"A01", "A02", "A03"})
+        if group == "Iwork":
+            expected.update(r for r in all_runs if r[:3] in {"B01", "B02", "B03"})
         check(set(lookup) == expected and len(metrics) == len(expected), group + " metrics")
         ops = read(folder + "/operating_points.csv")
         check(Counter(r["run"] for r in ops) == {r: 6 for r in expected}, group + " operating points")
@@ -77,7 +79,7 @@ def main():
                     check(int(r["n_images"]) == (975 if group == "G1work" else 922), "Test size")
         print(f"{group} verified with {len(train)} runs and {len(ops)} operating points.")
     k = "evaluation/G2work/"
-    check(len(all_runs) == 65, "Training run count")
+    check(len(all_runs) == 71, "Training run count")
     for path, size in (("metrics_per_run.csv", 4), ("operating_points.csv", 24), ("paired_diff.csv", 46),
                        ("evaluation_excl_aligned/excl_per_run.csv", 8), ("evaluation_excl_aligned/excl_only.csv", 4)):
         orig = [r for r in read(k + path) if r["run"][:3] in {"K07", "K08", "K09", "K10"}]
@@ -87,7 +89,7 @@ def main():
         values = [float(r[row["metric"]]) for r in metrics if r["group"] == row["group"]]
         check(len(values) == int(row["n_runs"]) == 5, "G2 seed count")
         check(abs(statistics.mean(values) - float(row["mean"])) < 0.000002, row["metric"])
-    print("All 65 training runs, the K07-K10 extracts and the G2 five-seed means verified.")
+    print("All 71 training runs, the K07-K10 extracts and the G2 five-seed means verified.")
 
 
 if __name__ == "__main__":
