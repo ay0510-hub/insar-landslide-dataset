@@ -36,8 +36,21 @@ To verify the published tables and split assignments with Python 3, run the foll
 python verify_release.py
 ```
 
+## Licenses
+
+The licenses below cover only the rights held by the project contributors.
+
+| Material | License |
+|---|---|
+| Python and PowerShell code in the repository root and `scripts/` | [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`) |
+| Original documentation, experiment settings, run lists, split assignments and evaluation tables in this release | [Creative Commons Attribution 4.0 International](licenses/CC-BY-4.0.txt) (`CC-BY-4.0`) |
+
+When sharing the CC BY material, credit [the project contributors](https://github.com/ay0510-hub/insar-landslide-dataset), link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. No attribution is required for facts outside the scope of copyright and related rights.
+
+**Software and weights.** The training scripts extend [Ultralytics 8.4.184](https://github.com/ultralytics/ultralytics/tree/v8.4.184), distributed under the [upstream AGPL license](https://github.com/ultralytics/ultralytics/blob/v8.4.184/LICENSE). The contributors adapted the detection trainer to use a custom spatial penalty. They published these changes on 2026-12-22 in `scripts/*/spatial_loss.py` and `scripts/history/spatial_loss_ablation.py`. The software is provided without warranty. Obtain dependencies and pretrained weights separately under their respective terms.
+
+**Source data.** The project contributors grant no rights to third-party imagery, annotations or other third-party material, including any copies in earlier revisions. The split tables use the original filenames to identify the tiles. Obtain the dataset from [Cai et al.](https://github.com/whuinsar/Automatic_Landslides_identification_with_InSAR) and consult the rights holders about permissions for reuse or redistribution.
+
 ## Dataset reference
 
 J. Cai, L. Zhang, J. Dong, J. Guo, Y. Wang and M. Liao (2023). [Automatic identification of active landslides over wide areas from time-series InSAR measurements using Faster RCNN](https://doi.org/10.1016/j.jag.2023.103516). *International Journal of Applied Earth Observation and Geoinformation*, 124, 103516.
-
-For questions about the source data, consult the [authors’ repository](https://github.com/whuinsar/Automatic_Landslides_identification_with_InSAR). This release does not grant rights to third-party data or software.
