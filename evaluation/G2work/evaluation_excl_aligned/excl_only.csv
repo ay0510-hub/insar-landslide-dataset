@@ -1,0 +1,11 @@
+﻿run,group,seed,n_images,n_gt,TP@conf0.45,FP@conf0.45,FN@conf0.45,TP@valR0.90,FP@valR0.90,FN@valR0.90
+K01_y26n_base_area_s0,y26n_base_area,0,86,118,97,71,21,97,73,21
+K02_y26n_base_area_s1,y26n_base_area,1,86,118,97,73,21,98,74,20
+K03_y26n_base_area_s2,y26n_base_area,2,86,118,98,73,20,98,76,20
+K04_y26n_spatial_area_s0,y26n_spatial_area,0,86,118,96,61,22,97,68,21
+K05_y26n_spatial_area_s1,y26n_spatial_area,1,86,118,97,58,21,97,73,21
+K06_y26n_spatial_area_s2,y26n_spatial_area,2,86,118,95,65,23,97,77,21
+K07_y26n_base_area_s3,y26n_base_area,3,86,118,98,71,20,98,71,20
+K08_y26n_spatial_area_s3,y26n_spatial_area,3,86,118,96,60,22,96,72,22
+K09_y26n_base_area_s4,y26n_base_area,4,86,118,97,72,21,98,82,20
+K10_y26n_spatial_area_s4,y26n_spatial_area,4,86,118,98,54,20,100,62,18

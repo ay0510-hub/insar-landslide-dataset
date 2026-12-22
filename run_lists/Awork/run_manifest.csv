@@ -1,0 +1,11 @@
+run_id,tier,priority,name,weights,variant,data_yaml,split,epochs,close_mosaic,seed,tau,lam,use_iso,use_color,use_protect,extra_args,project,output_dir,est_minutes,status,notes
+A01,A,1,A01_y26n_base_rand_s0,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,0,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A01_y26n_base_rand_s0,28.96,reuse,原稿基线，配置不变时直接复用；把原输出复制到 output_dir
+A02,A,1,A02_y26n_base_rand_s1,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,1,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A02_y26n_base_rand_s1,28.96,pending,
+A03,A,1,A03_y26n_base_rand_s2,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,2,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A03_y26n_base_rand_s2,28.96,pending,
+A04,A,1,A04_y26n_base_rand_s3,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,3,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A04_y26n_base_rand_s3,28.96,pending,
+A05,A,1,A05_y26n_base_rand_s4,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,100,10,4,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A05_y26n_base_rand_s4,28.96,pending,
+A06,A,1,A06_y26n_spatial_rand_s0,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,rand,100,10,0,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A06_y26n_spatial_rand_s0,36.43,reuse,原稿空间惩罚组，配置不变时直接复用
+A07,A,1,A07_y26n_spatial_rand_s1,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,rand,100,10,1,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A07_y26n_spatial_rand_s1,36.43,pending,
+A08,A,1,A08_y26n_spatial_rand_s2,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,rand,100,10,2,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A08_y26n_spatial_rand_s2,36.43,pending,
+A09,A,1,A09_y26n_spatial_rand_s3,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,rand,100,10,3,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A09_y26n_spatial_rand_s3,36.43,pending,
+A10,A,1,A10_y26n_spatial_rand_s4,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,rand,100,10,4,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/A10_y26n_spatial_rand_s4,36.43,pending,

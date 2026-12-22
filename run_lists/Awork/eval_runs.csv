@@ -1,0 +1,11 @@
+name,group,seed,baseline_group,test_json,val_json
+A01_y26n_base_rand_s0,y26n_base_rand,0,,@WORK@/runs/A01_y26n_base_rand_s0/eval_test/predictions.jsonl,@WORK@/runs/A01_y26n_base_rand_s0/eval_val/predictions.jsonl
+A02_y26n_base_rand_s1,y26n_base_rand,1,,@WORK@/runs/A02_y26n_base_rand_s1/eval_test/predictions.jsonl,@WORK@/runs/A02_y26n_base_rand_s1/eval_val/predictions.jsonl
+A03_y26n_base_rand_s2,y26n_base_rand,2,,@WORK@/runs/A03_y26n_base_rand_s2/eval_test/predictions.jsonl,@WORK@/runs/A03_y26n_base_rand_s2/eval_val/predictions.jsonl
+A04_y26n_base_rand_s3,y26n_base_rand,3,,@WORK@/runs/A04_y26n_base_rand_s3/eval_test/predictions.jsonl,@WORK@/runs/A04_y26n_base_rand_s3/eval_val/predictions.jsonl
+A05_y26n_base_rand_s4,y26n_base_rand,4,,@WORK@/runs/A05_y26n_base_rand_s4/eval_test/predictions.jsonl,@WORK@/runs/A05_y26n_base_rand_s4/eval_val/predictions.jsonl
+A06_y26n_spatial_rand_s0,y26n_spatial_rand,0,y26n_base_rand,@WORK@/runs/A06_y26n_spatial_rand_s0/eval_test/predictions.jsonl,@WORK@/runs/A06_y26n_spatial_rand_s0/eval_val/predictions.jsonl
+A07_y26n_spatial_rand_s1,y26n_spatial_rand,1,y26n_base_rand,@WORK@/runs/A07_y26n_spatial_rand_s1/eval_test/predictions.jsonl,@WORK@/runs/A07_y26n_spatial_rand_s1/eval_val/predictions.jsonl
+A08_y26n_spatial_rand_s2,y26n_spatial_rand,2,y26n_base_rand,@WORK@/runs/A08_y26n_spatial_rand_s2/eval_test/predictions.jsonl,@WORK@/runs/A08_y26n_spatial_rand_s2/eval_val/predictions.jsonl
+A09_y26n_spatial_rand_s3,y26n_spatial_rand,3,y26n_base_rand,@WORK@/runs/A09_y26n_spatial_rand_s3/eval_test/predictions.jsonl,@WORK@/runs/A09_y26n_spatial_rand_s3/eval_val/predictions.jsonl
+A10_y26n_spatial_rand_s4,y26n_spatial_rand,4,y26n_base_rand,@WORK@/runs/A10_y26n_spatial_rand_s4/eval_test/predictions.jsonl,@WORK@/runs/A10_y26n_spatial_rand_s4/eval_val/predictions.jsonl

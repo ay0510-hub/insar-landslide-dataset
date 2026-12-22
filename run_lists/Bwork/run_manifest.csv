@@ -1,0 +1,4 @@
+run_id,tier,priority,name,weights,variant,data_yaml,split,epochs,close_mosaic,seed,tau,lam,use_iso,use_color,use_protect,extra_args,project,output_dir,est_minutes,status,notes
+B01,B,2,B01_y26n_base_slice_e50_s0,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,50,5,0,,,,,,warmup_epochs=1.5,@WORK@/runs,@WORK@/runs/B01_y26n_base_slice_e50_s0,27.68,pending,5962 张训练图，50 轮 = 9350 次迭代，对齐基线 9400 次
+B02,B,2,B02_y26n_base_slice_e50_s1,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,50,5,1,,,,,,warmup_epochs=1.5,@WORK@/runs,@WORK@/runs/B02_y26n_base_slice_e50_s1,27.68,pending,5962 张训练图，50 轮 = 9350 次迭代，对齐基线 9400 次
+B03,B,2,B03_y26n_base_slice_e50_s2,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,rand,50,5,2,,,,,,warmup_epochs=1.5,@WORK@/runs,@WORK@/runs/B03_y26n_base_slice_e50_s2,27.68,pending,5962 张训练图，50 轮 = 9350 次迭代，对齐基线 9400 次

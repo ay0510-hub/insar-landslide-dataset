@@ -1,0 +1,34 @@
+{
+  "split": "g2",
+  "csv_sha256": "90db11dde040cb9b958eabb8f925604fa324ce107299b3b2bda0d27ddcf291cb",
+  "counts": {
+    "train": {
+      "images": 2988,
+      "boxes": 6280,
+      "bases": 282
+    },
+    "val": {
+      "images": 988,
+      "boxes": 2072,
+      "bases": 93
+    },
+    "test": {
+      "images": 1008,
+      "boxes": 1920,
+      "bases": 87
+    }
+  },
+  "batches_per_epoch": 94,
+  "runs": [
+    "K01_y26n_base_area_s0",
+    "K02_y26n_base_area_s1",
+    "K03_y26n_base_area_s2",
+    "K04_y26n_spatial_area_s0",
+    "K05_y26n_spatial_area_s1",
+    "K06_y26n_spatial_area_s2",
+    "K07_y26n_base_area_s3",
+    "K08_y26n_spatial_area_s3",
+    "K09_y26n_base_area_s4",
+    "K10_y26n_spatial_area_s4"
+  ]
+}

@@ -1,0 +1,7 @@
+# Preserve the archived CSV bytes and split checksum on every platform.
+*.csv -text
+*.py text eol=lf
+*.md text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.ps1 text eol=crlf

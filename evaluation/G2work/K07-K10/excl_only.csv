@@ -1,0 +1,5 @@
+run,group,seed,n_images,n_gt,TP@conf0.45,FP@conf0.45,FN@conf0.45,TP@valR0.90,FP@valR0.90,FN@valR0.90
+K07_y26n_base_area_s3,y26n_base_area,3,86,118,98,71,20,98,71,20
+K08_y26n_spatial_area_s3,y26n_spatial_area,3,86,118,96,60,22,96,72,22
+K09_y26n_base_area_s4,y26n_base_area,4,86,118,97,72,21,98,82,20
+K10_y26n_spatial_area_s4,y26n_spatial_area,4,86,118,98,54,20,100,62,18

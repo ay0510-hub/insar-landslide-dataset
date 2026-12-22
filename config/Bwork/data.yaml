@@ -1,0 +1,7 @@
+path: "@WORK@/datasets/InSAR"
+train: "@WORK@/datasets/InSAR-tiled-320/train.txt"
+val: images/val
+test: images/test
+nc: 1
+names:
+- deformation_anomaly

@@ -1,12 +1,41 @@
 # Evaluating Landslide Detectors on InSAR Images: Effects of Data Splits, Random Seeds, and Operating Points
 
-This repository accompanies the study of how data splits, random seeds and operating points affect landslide detection on InSAR images. It documents the random tile split, the split grouped by source image and the prefix-held-out split.
+This repository provides the split lists, experiment settings, scripts and evaluation tables for our study of landslide detection on InSAR images. The experiments compare three ways of splitting 4,984 tiles derived from 462 source images.
 
-## Dataset access
+**[Download the original dataset from Cai et al. (2023)](https://github.com/whuinsar/Automatic_Landslides_identification_with_InSAR)**. The current release excludes images, annotations, trained weights and per-image predictions. Each row in the [split list](splits/insar_landslide_splits.csv) identifies a tile by its original filename stem.
 
-Obtain the images and annotations directly from [Cai et al. (2023)](https://github.com/whuinsar/Automatic_Landslides_identification_with_InSAR). The current release contains no images or annotation files. Use the original authors’ repository for data access, terms of use and citation.
+## Experiment guide
+
+| Split | Training tiles | Validation tiles | Test tiles | Training runs | Evaluation tables |
+|---|---:|---:|---:|---:|---|
+| Random by tile | 2,990 | 996 | 998 | 10 | [Awork](evaluation/Awork/) |
+| Random by tile, with training crops | 2,990 | 996 | 998 | 3 | [Bwork](evaluation/Bwork/) |
+| Grouped by source image | 2,992 | 1,000 | 992 | 42 | [G1work](evaluation/G1work/) |
+| Prefix held out | 2,988 | 988 | 1,008 | 10 | [G2work](evaluation/G2work/) |
+
+Counts refer to the original tiles before adding training crops. Bwork reuses three Awork baseline evaluations for paired comparisons. The four rows represent **65 distinct training runs**.
+
+For the prefix-held-out split, the test set contains all tiles with prefix `S157_1`. Compare the [ten runs](evaluation/G2work/metrics_per_run.csv) or the [five paired seeds](evaluation/G2work/paired_summary.csv). The [K07–K10 tables](evaluation/G2work/K07-K10/) isolate the added runs for seeds 3 and 4. These four runs are already included in the ten-run tables.
+
+## Reproduce the comparisons
+
+| Path | What to use it for |
+|---|---|
+| [splits/](splits/README_splits.md) | Map original filenames to tile IDs and subsets. Inspect the 86 flagged renderings. |
+| [run_lists/](run_lists/) | Match training settings and evaluation groups by run name and seed. |
+| [config/](config/) | Recover dataset configurations, file checksums and source-image groups for resampling. |
+| [scripts/](scripts/) | Train the detectors, evaluate predictions and inspect the spatial penalty. |
+| [evaluation/](evaluation/README.md) | Compare per-run metrics, operating points, paired differences and sensitivity analyses. |
+| [Reproduction guide](REPRODUCE.md) | Configure a local workspace with a separately obtained dataset and initialization weights. |
+
+To verify the published tables and split assignments with Python 3, run the following command from the repository root. This check requires no imagery, weights or GPU.
+
+```bash
+python verify_release.py
+```
 
 ## Dataset reference
 
 J. Cai, L. Zhang, J. Dong, J. Guo, Y. Wang and M. Liao (2023). [Automatic identification of active landslides over wide areas from time-series InSAR measurements using Faster RCNN](https://doi.org/10.1016/j.jag.2023.103516). *International Journal of Applied Earth Observation and Geoinformation*, 124, 103516.
 
+For questions about the source data, consult the [authors’ repository](https://github.com/whuinsar/Automatic_Landslides_identification_with_InSAR). This release does not grant rights to third-party data or software.

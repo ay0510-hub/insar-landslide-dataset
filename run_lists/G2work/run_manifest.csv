@@ -1,0 +1,11 @@
+run_id,tier,priority,name,weights,variant,data_yaml,split,epochs,close_mosaic,seed,tau,lam,use_iso,use_color,use_protect,extra_args,project,output_dir,est_minutes,status,notes
+K01,G2,1,K01_y26n_base_area_s0,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,area,100,10,0,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K01_y26n_base_area_s0,28.96,pending,按原图分组的划分（area），不复用旧权重
+K02,G2,1,K02_y26n_base_area_s1,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,area,100,10,1,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K02_y26n_base_area_s1,28.96,pending,按原图分组的划分（area），不复用旧权重
+K03,G2,1,K03_y26n_base_area_s2,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,area,100,10,2,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K03_y26n_base_area_s2,28.96,pending,按原图分组的划分（area），不复用旧权重
+K04,G2,1,K04_y26n_spatial_area_s0,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,area,100,10,0,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K04_y26n_spatial_area_s0,36.43,pending,按原图分组的划分（area），不复用旧权重
+K05,G2,1,K05_y26n_spatial_area_s1,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,area,100,10,1,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K05_y26n_spatial_area_s1,36.43,pending,按原图分组的划分（area），不复用旧权重
+K06,G2,1,K06_y26n_spatial_area_s2,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,area,100,10,2,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K06_y26n_spatial_area_s2,36.43,pending,按原图分组的划分（area），不复用旧权重
+K07,G2,1,K07_y26n_base_area_s3,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,area,100,10,3,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K07_y26n_base_area_s3,28.96,pending,前缀留出划分补种子（基线，种子 3）：与同种子的另一配置成对比较
+K08,G2,1,K08_y26n_spatial_area_s3,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,area,100,10,3,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K08_y26n_spatial_area_s3,36.43,pending,前缀留出划分补种子（惩罚项，种子 3）：与同种子的另一配置成对比较
+K09,G2,1,K09_y26n_base_area_s4,@WORK@/yolo26n.pt,base,@WORK@/config/data.yaml,area,100,10,4,,,,,,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K09_y26n_base_area_s4,28.96,pending,前缀留出划分补种子（基线，种子 4）：与同种子的另一配置成对比较
+K10,G2,1,K10_y26n_spatial_area_s4,@WORK@/yolo26n.pt,spatial,@WORK@/config/data.yaml,area,100,10,4,0.45,0.05,1,1,1,warmup_epochs=3.0,@WORK@/runs,@WORK@/runs/K10_y26n_spatial_area_s4,36.43,pending,前缀留出划分补种子（惩罚项，种子 4）：与同种子的另一配置成对比较
